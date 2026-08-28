@@ -1,15 +1,15 @@
-# ☸️ Migration d'une Application Legacy vers Kubernetes
+# Migration d'une Application Legacy vers Kubernetes
 
-## 📋 Description
+## Description
 Migration d'une application **WordPress monolithique** vers **Kubernetes** en intégrant une observabilité complète et une automatisation CI/CD moderne avec **Jenkins X** (pipelines) et **ArgoCD** (GitOps).
 
-## 🎯 Objectifs
+## Objectifs
 - Conteneuriser et déployer WordPress sur Kubernetes
 - Mettre en place une observabilité complète (métriques, logs, alertes)
 - Automatiser le pipeline CI/CD avec Jenkins X et ArgoCD
 - Sécuriser l'infrastructure (RBAC, NetworkPolicies, Velero)
 
-## 🛠️ Technologies utilisées
+## Technologies utilisées
 | Technologie | Rôle |
 |---|---|
 | Kubernetes | Orchestration de conteneurs |
@@ -21,7 +21,7 @@ Migration d'une application **WordPress monolithique** vers **Kubernetes** en in
 | Loki + Promtail | Centralisation des logs |
 | WordPress | Application migrée |
 
-## 📐 Architecture
+## Architecture
 ```
 ┌────────────────────────────────────────────────────┐
 │                  Cluster Kubernetes                │
@@ -44,7 +44,7 @@ Migration d'une application **WordPress monolithique** vers **Kubernetes** en in
 └────────────────────────────────────────────────────┘
 ```
 
-## 🔧 Fonctionnalités
+## Fonctionnalités
 ### 1. Conteneurisation & Déploiement
 - Dockerfile pour WordPress
 - Déploiement Helm avec StatefulSets pour MySQL
@@ -65,9 +65,6 @@ Migration d'une application **WordPress monolithique** vers **Kubernetes** en in
 - **RBAC** : Contrôle d'accès par rôles Kubernetes
 - **NetworkPolicies** : Isolation des namespaces
 
-## 🎓 Contexte académique
+## Contexte académique
 Module : Virtualisation, conteneurisation et cloud computing — Master 2 RETEL, UCAD — 2025  
 Formateur : Cheikh DIENG
-
----
-*Mame Yacine Ndiaye — Master 2 RETEL, Université Cheikh Anta Diop*
